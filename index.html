@@ -8,8 +8,18 @@
   <!-- Bootstrap CSS -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
 
-  <!-- Add your libraries' stylesheet links here -->
+<!-- Add your libraries' stylesheet links here -->
+  <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
+  <!-- Animate -->
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- Hover -->
+    <link href="css/hover-min.css" rel="stylesheet">
+    <link href="css/hover.css" rel="stylesheet" media="all">
   <!-- Your own styles stay last -->
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -19,14 +29,14 @@
     <div class="container py-5">
       <p class="eyebrow mb-2">Fridays, June to September</p>
 
-      <h1 class="display-4 fw-bold mb-3">
+      <h1 class="display-4 fw-bold mb-3 animate__animated animate__bounceIn">
         <span id="hero-title">Lakeside Night Market</span>
       </h1>
 
       <p class="lead mb-4">Local food, makers and music on the waterfront, 6 pm to midnight.</p>
 
-      <a href="#" class="btn btn-warning btn-lg me-2">See the vendors</a>
-      <a href="#" class="btn btn-outline-light btn-lg">Plan your visit</a>
+      <a href="#" class="btn btn-warning btn-lg me-2 hvr-float">See the vendors</a>
+      <a href="#" class="btn btn-outline-light btn-lg hvr-float">Plan your visit</a>
     </div>
   </header>
 
@@ -67,7 +77,7 @@
     <section id="visit" class="visit py-5">
       <div class="container">
         <div class="row align-items-center g-4">
-          <div class="col-md-6">
+          <div data-aos="fade-up" class="col-md-6">
             <h2>Plan your visit</h2>
             <p>The market is free to enter. It's a short walk from public transit, and parking is available at both entrances.</p>
           </div>
@@ -89,12 +99,21 @@
     </div>
   </footer>
 
-  <!-- Bootstrap JS -->
+<!-- Bootstrap JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
-  <!-- Add your libraries' scripts here -->
+<!-- Add your libraries' scripts here -->
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
-  <!-- Add any setup code your libraries need here, after their scripts -->
+
+<!-- Add any setup code your libraries need here, after their scripts -->
+  <!-- AOS -->
+  <script>
+    AOS.init();
+  </script>
+
+
 
 </body>
 </html>
